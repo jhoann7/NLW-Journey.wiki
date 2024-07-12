@@ -1,13 +1,15 @@
-HTML
+-HTML
 
 hypertext
 Markup
 tags, elementos
 Language
-CSS
+
+-CSS
 
 Cascading Style Sheet
-JavaScript
+
+-JavaScript
 
 Interpretada pelo browser
 dinâmica
@@ -15,7 +17,8 @@ orientada a objeto
 ECMAScripts trazendo inovaçãoes
 Conseitos fundamentais de programação
 
-Comentarios
+-Comentarios
+
 Declaração de variáveis (const, let)
 Operadores (Atribuição, concatenação, matemáticos)
 Tipos de dados (string, number, boolean, date)
